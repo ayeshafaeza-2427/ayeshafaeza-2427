@@ -1,57 +1,84 @@
-# Hi, I'm AYESHA FAEZA 👋
+# 👋 Hey there, I'm Ayesha Faeza!
 
-**First Year Undergraduate | Google Student Ambassador | GSSoC'26 Ambassador | Aspiring AI Developer**
+### 💻 IT Student | Aspiring AI Engineer | Tech Explorer
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ayeshafaeza-2427&label=Profile%20Views&color=0e75b6&style=flat" alt="Ayesha Faeza" />
-</p>
+✨ Turning ideas into technology, learning something new every day, and building things that matter!
 
----
-
-### 🌟 About Me
-I'm a passionate First Year Undergraduate student who loves exploring the world of technology, creativity, and innovation. While continuously learning and growing every day, I'm currently building a strong foundation in programming with the goal of becoming a skilled AI Developer. Alongside technical learning, I'm improving my problem-solving skills and preparing to dive deeper into DSA, development, and real-world projects.
-
-Being a GSSoC'26 Ambassador and a Google Student Ambassador has motivated me to stay active in tech communities, connect with inspiring people, and explore opportunities that help me grow both technically and personally. I enjoy turning ideas into reality through code while continuously challenging myself to learn, improve, and create meaningful projects that combine creativity, innovation, and impact.
+- 🎓 B.Tech Information Technology student at **Bhoj Reddy Engineering College for Women**
+- 🤖 Exploring Artificial Intelligence and emerging technologies
+- 🌱 Currently learning **Java, Data Structures & Problem Solving**
+- 🚀 Building practical solutions through projects and hackathons
+- 🌍 Actively involved in developer communities and campus initiatives
+- 🎯 Dreaming big, learning constantly, and growing one commit at a time!
 
 ---
 
-### 🚀 What Defines Me
-*   🎓 **First Year Undergraduate**
-*   🏆 **GSSoC'26 Ambassador**
-*   🌐 **Google Student Ambassador**
-*   🤖 **Aspiring AI Developer**
-*   💡 **Passionate about coding & creativity**
-*   🚀 **Open Source Enthusiast**
+### 🛠️ Tech Stack & Tools
+
+**Languages, Frameworks & Technologies**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+
+**Cloud, Databases & Platforms**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+**Development Environment**
+
+![Bash](https://img.shields.io/badge/Bash_Script-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white)
 
 ---
 
-### 🛠 Tech Stack
-I have experience with these technologies and am constantly adding more to my repertoire:
+### 🏆 Leadership & Community
 
-| Category | Skills |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/python-3776ab.svg?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/c-00599c.svg?style=for-the-badge&logo=c&logoColor=white) |
-| **Web Tech** | ![HTML5](https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
-| **Tools/Version Control** | ![Git](https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+- 🌟 **Google Student Ambassador** – Promoting Google's developer technologies and AI initiatives.
+- ☁️ **AWS Student Builder** – Engaging with cloud technologies and student developer communities.
+- 💡 **Campus Mantri – GeeksforGeeks** – Encouraging coding, learning and problem-solving.
+- 🎤 Public speaking, student engagement and community building.
 
 ---
 
-### 📈 Currently Learning & Focus
-*   🐍 **Mastering Python** for automation and AI applications.
-*   💻 **Deepening C knowledge** for low-level understanding.
-*   🧩 **Data Structures & Algorithms (DSA):** Solving problems to build strong logical foundations.
-*   🚀 **Building consistency** by contributing to Open Source projects daily.
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayeshafaeza-2427&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshafaeza-2427&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ayeshafaeza-2427&theme=tokyonight&hide_border=true)
 
 ---
 
-### 🤝 Connect With Me
-<p align="left">
-<a href="https://linkedin.com/in/sf-dev" target="_blank"><img align="center" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-<a href="https://github.com/ayeshafaeza-2427" target="_blank"><img align="center" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
-<a href="https://instagram.com/your_instagram" target="_blank"><img align="center" src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
-<a href="https://discord.com/users/AYESHAFEZA2427" target="_blank"><img align="center" src="https://img.shields.io/badge/discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="discord" /></a>
-</p>
+### 🌐 Let's Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/af-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/ayeshafaeza-2427)
+[![Credly](https://img.shields.io/badge/Credly-Certifications-orange?style=for-the-badge&logo=credly)](https://credly.com/users/ayesha-faeza)
 
 ---
 
-<p align="center">✨ Thank you for visiting my profile. Wishing you success, growth, and endless opportunities in your tech journey! 🚀</p>
+### 💫 A Little More About Me
+
+- ☕ Powered by curiosity and probably a little too much ambition.
+- 🧩 I love solving problems and turning ideas into real-world solutions.
+- 🎤 Comfortable on stage, in tech communities, and behind the keyboard.
+- 🌱 Always a beginner at something, always learning something new.
+
+**"Dream big. Build boldly. Keep learning. Repeat. 🔁"**
+
+⭐ If you find something interesting here, feel free to explore my repositories!
+
