@@ -47,7 +47,7 @@
 ### 🏆 Leadership & Community
 
 - 🌟 **Google Student Ambassador** – Promoting Google's developer technologies and AI initiatives.
-- ☁️ **AWS Student Builder** – Engaging with cloud technologies and student developer communities.
+- ☁️ **AWS Student Builder Campus Leader** – Engaging with cloud technologies and student developer communities.
 - 💡 **Campus Mantri – GeeksforGeeks** – Encouraging coding, learning and problem-solving.
 - 🎤 Public speaking, student engagement and community building.
 
